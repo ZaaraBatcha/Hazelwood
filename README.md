@@ -1,6 +1,11 @@
-# Hazelwood - Computer Science A-level NEA
+<img width="1046" height="536" alt="image" src="https://github.com/user-attachments/assets/8a51fa28-5ae7-41f1-a7ad-5c5b3dcb9d3c" /># Hazelwood - Computer Science A-level NEA
 
 A 2D pixel exploration and quest game built in Python using Pygame. The project follows the story of Hazelwood, a quiet village with NPC interactions, quests, atmospheric ambience, and a final challenge sequence.
+
+<img width="1046" height="536" alt="image" src="https://github.com/user-attachments/assets/05acdb86-32c9-4961-bd52-c1dba38790ba" />
+<img width="1046" height="537" alt="image" src="https://github.com/user-attachments/assets/45a8f889-6c97-4936-9a6e-43c5f125f6a2" />
+<img width="1046" height="537" alt="image" src="https://github.com/user-attachments/assets/c58e9df4-1da5-4130-a74c-d2b07a716877" />
+
 
 ## Overview
 
