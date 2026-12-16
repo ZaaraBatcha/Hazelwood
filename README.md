@@ -27,6 +27,7 @@ This project focuses on:
 - Pause menu, settings menu, and player guide
 - Screenshot/gallery system
 - Zen mode for relaxed exploration
+- Game assets designed by me, and world map tiles sourced from _Kenney_
 
 ## Requirements
 
@@ -81,4 +82,4 @@ This project is designed as a standalone desktop game and is best run from the p
 
 ## License
 
-This project is for educational use as part of the NEA submission. See the project files and assets for any specific licensing or usage notes.
+See the project files and assets for any specific licensing or usage notes. 
